@@ -1,0 +1,1 @@
+import{_ as s,aO as o,j as r,e1 as a}from"./index-Bt083iyq.js";function c(){const{user:e}=s(),{search:t}=o();return r.jsx(a,{to:`/instructor/s/${encodeURIComponent(e??"")}${t}`,replace:!0})}export{c as LegacyStudentRedirect};
